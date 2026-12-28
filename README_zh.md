@@ -51,6 +51,7 @@ CN [中文](README_zh.md) | EN [English](README.md)
 | VisualWebBench | https://visualwebbench.github.io | 2024 | 提供对多模态大型语言模型（MLLMs）在网页特定任务上的细粒度评估。 | 1,534 instances from 139 real websites across 87 sub-domains | 任务成功率, 轮次成功率, 效率得分, Metrics | Text Match, Image Match, Element Match, Action Match | Web |
 | WONDERBREAD | https://github.com/HazyResearch/wonderbread | 2024 | 专注于业务流程管理（BPM）任务，如文档编制、知识转移和流程改进。 | 2,928 human demonstrations across 598 distinct workflows | 任务成功率, 步骤成功率, 效率得分, 策略下完成度 | Text Match, Action Match, State Information | Web |
 | WebOlympus | / | 2024 | 一个为网页代理提供的开放平台，简化了在实时网站上运行演示、评估和数据收集的过程。 | 50 tasks | 任务成功率, 步骤成功率 | Action Match | Web |
+| SkyBench | https://0xtigerclaw.github.io/skybench/ | 2026 | 评估智能体能否根据虚构简历填写含 15 个字段的求职申请表，并将缺乏依据的字段留空。 | 8 份评测简历，100 份练习简历 | 任务成功率，字段准确率 | 将保存的草稿与参考答案逐项比对 | Web |
 | AndroidEnv | https://github.com/google-deepmind/android_env | 2021 | 提供基于Android生态系统的开源平台，包含约30个应用程序的100多个任务，专注于各种Android交互的强化学习。 | 100+ tasks | 不适用 | NA | Android |
 | PIXELHELP | https://github.com/google-research/google-research/tree/master/seq2act | 2020 | 包含自然语言指令语料库，与四个任务类别中的UI操作配对，有助于将语言与UI交互联系起来。 | 187 multi-step instructions | 步骤成功率 | Element Match, Action Match | Android |
 | Mobile-Env | https://github.com/X-LANCE/Mobile-Env | 2024 | 用于Android GUI基准测试的综合工具包，可对真实应用程序交互进行受控评估。 | 224 tasks | 任务成功率, 步骤成功率 | Text Match, Element Match, Image Match, State Information | Android |
