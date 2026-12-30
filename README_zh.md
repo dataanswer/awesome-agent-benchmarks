@@ -79,6 +79,7 @@ CN [中文](README_zh.md) | EN [English](README.md)
 | AgentStudio | https://computer-agents.github.io/agent-studio | 2024 | 用于创建和基准测试通用虚拟代理的开放工具包，支持跨各种软件应用程序的复杂交互。 | NA | 步骤成功率 | Action Match, State Information and Image Match | Windows, Linux, macOS |
 | CRAB | https://github.com/crab-benchmark | 2024 | 跨环境基准，评估移动和桌面设备上的代理，使用基于图形的评估方法处理多条正确路径和任务灵活性。 | 120 tasks | 步骤成功率, 效率得分 | Action Match | Linux, Android |
 | ScreenSpot | https://github.com/niucckevin/SeeClick | 2024 | 带有预训练GUI基础的基于视觉的GUI基准，评估代理仅使用截图与移动、桌面和网页平台上的GUI元素交互的能力。 | 1,200 instructions | 步骤成功率 | Action Match | iOS, Android, macOS, Windows, Web |
+| TickCUA Boards | https://huggingface.co/datasets/sungguk/TickCUA-Boards | 2026 | 反转提示顺序后，即使排序后的最终画面相同，也需要点击不同的报告。 | 1,188 个列表，8,316 张 RGB 截图 | Timely Both | 两种顺序下均须在按钮启用后 600 毫秒内首次点击正确目标 | Web |
 
 ......<br>
 

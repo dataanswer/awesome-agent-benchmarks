@@ -86,6 +86,7 @@ Save hours of research time—get straight to what matters.
 | AgentStudio | https://computer-agents.github.io/agent-studio | 2024 | Open toolkit for creating and benchmarking general-purpose virtual agents, supporting complex interactions across diverse software applications. | NA | Step Success Rate | Action Match, State Information and Image Match | Windows, Linux, macOS |
 | CRAB | https://github.com/crab-benchmark | 2024 | Cross-environment benchmark evaluating agents across mobile and desktop devices, using a graph-based evaluation method to handle multiple correct paths and task flexibility. | 120 tasks | Step Success Rate, Efficiency Score | Action Match | Linux, Android |
 | ScreenSpot | https://github.com/niucckevin/SeeClick | 2024 | Vision-based GUI benchmark with pre-trained GUI grounding, assessing agents' ability to interact with GUI elements across mobile, desktop, and web platforms using only screenshots. | 1,200 instructions | Step Success Rate | Action Match | iOS, Android, macOS, Windows, Web |
+| TickCUA Boards | https://huggingface.co/datasets/sungguk/TickCUA-Boards | 2026 | Reversing alerts changes which report to click after sorting, even with an identical final screen. | 1,188 lists, 8,316 RGB screens | Timely Both | Correct first enabled click in both orders within 600 ms | Web |
 
 ..............<br>
 
