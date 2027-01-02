@@ -82,6 +82,12 @@ CN [中文](README_zh.md) | EN [English](README.md)
 
 ......<br>
 
+### 💻 编程智能体
+
+| 评测集 | 链接 | 发布时间 | 亮点 | 数据规模 | 指标 | 评估内容 | 平台 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyGameGym | https://github.com/InfronAI/TinyGameGym | 2026 | 在保持程序行为的前提下缩小 WebAssembly 文件。 | 20 个任务 | 相对基线节省的字节比例，最低为 0 | 编译失败或未通过公开及留出用例时得 0 分。 | Harbor（19 个 WASI 任务，1 个 WASM-4 任务） |
+
 
 > 💡 **为了方便大家查找，我们提供了一个完整列表在线访问 → [agentbench-navigator](https://www.dataanswer.top/)**
 
