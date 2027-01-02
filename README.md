@@ -89,6 +89,12 @@ Save hours of research time—get straight to what matters.
 
 ..............<br>
 
+### 💻 Coding agents
+
+| Benchmark | Link | Year | Highlight | Data Size | Metric | Measurement | Platform |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyGameGym | https://github.com/InfronAI/TinyGameGym | 2026 | Shrink a WebAssembly binary while preserving its behavior. | 20 tasks | Fraction of baseline bytes saved, floored at zero | A failed build or any failed public or held-out check scores zero. | Harbor (19 WASI tasks, 1 WASM-4 task) |
+
 ## 🤝 How to Contribute
 
 We welcome all forms of contributions! Help make this list even better:
